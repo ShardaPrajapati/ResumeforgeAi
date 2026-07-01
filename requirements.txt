@@ -1,0 +1,20 @@
+customtkinter
+reportlab
+pillow
+
+ResumeForgeAI/
+│
+├── app.py
+├── requirements.txt
+│
+├── assets/
+│
+├── database/
+│
+├── exports/
+│
+├── pdf/
+│
+├── ui/
+│
+└── utils/
